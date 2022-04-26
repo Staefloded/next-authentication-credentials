@@ -4,7 +4,8 @@
   "description": "",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node init && node server.js",
+    "preinstall": "node dist/setup.js"
   },
   "author": "",
   "license": "ISC",
